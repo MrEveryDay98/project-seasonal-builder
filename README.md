@@ -25,3 +25,6 @@ The page includes [Pyodide](https://github.com/pyodide/pyodide) 0.29.5, a versio
 the browser, unmodified. It is under the Mozilla Public License 2.0; the text is in
 [LICENSES/pyodide-MPL-2.0.txt](LICENSES/pyodide-MPL-2.0.txt), and the source is at
 https://github.com/pyodide/pyodide.
+
+It also includes parts of [Python](https://www.python.org/) itself, under the licence in
+[LICENSES/python-PSF.txt](LICENSES/python-PSF.txt).
