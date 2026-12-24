@@ -14,8 +14,11 @@ Legend of Zelda with both its quests, rebuilt in the style of Oracle of Seasons.
 To use it, open the page, drop in your games, choose how the game starts, and press Build ROM.
 You can also download `index.html` and open it on your computer without the internet.
 
-The page has been tested in Chromium. The finished ROM hasn't been tested on a real Game Boy
-Color; play it in an emulator.
+**The second quest is still being worked on.** It's in every ROM, but expect problems in it.
+
+The page has been tested in Chromium. Play the finished ROM in an emulator: on a real console with
+a flash cartridge it runs, but it has crashed there, and the cause isn't known yet. The page has a
+changelog.
 
 This is a fan project. It is not connected with, or endorsed by, Nintendo or Capcom.
 
