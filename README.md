@@ -14,10 +14,10 @@ Legend of Zelda, rebuilt in the style of Oracle of Seasons.
 To use it, open the page, drop in your games, choose how the game starts, and press Build ROM.
 You can also download `index.html` and open it on your computer without the internet.
 
-**The second quest is still being worked on, so start with the first quest.** The page builds a ROM
-with only the first quest, or one with both. On a real console with a flash cartridge, the ROM with
-both quests has crashed at random, and the cause isn't known yet. The ROM with only the first quest
-hasn't crashed so far, but it has only been played there for a short time.
+**The second quest is still being worked on.** Crashes may occur, if they do please send a
+screenshot/photo of the dump image to the
+[GitHub issues page](https://github.com/MrEveryDay98/project-seasonal/issues). The page builds a ROM
+with only the first quest, or one with both.
 
 The page has been tested in Chromium. It has a changelog.
 
