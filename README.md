@@ -1,7 +1,7 @@
 # Project Seasonal builder
 
 A web page that turns your own copies of two games into one Game Boy Color ROM: the first
-Legend of Zelda with both its quests, rebuilt in the style of Oracle of Seasons.
+Legend of Zelda, rebuilt in the style of Oracle of Seasons.
 
 - **Bring your own games.** You need your own legally owned copies of The Legend of Zelda (NES)
   and Oracle of Seasons (Game Boy Color). Oracle of Ages and Link's Awakening DX are optional.
@@ -14,11 +14,12 @@ Legend of Zelda with both its quests, rebuilt in the style of Oracle of Seasons.
 To use it, open the page, drop in your games, choose how the game starts, and press Build ROM.
 You can also download `index.html` and open it on your computer without the internet.
 
-**The second quest is still being worked on.** It's in every ROM, but expect problems in it.
+**The second quest is still being worked on, so start with the first quest.** The page builds a ROM
+with only the first quest, or one with both. On a real console with a flash cartridge, the ROM with
+both quests has crashed at random, and the cause isn't known yet. The ROM with only the first quest
+hasn't crashed so far, but it has only been played there for a short time.
 
-The page has been tested in Chromium. Play the finished ROM in an emulator: on a real console with
-a flash cartridge it runs, but it has crashed there, and the cause isn't known yet. The page has a
-changelog.
+The page has been tested in Chromium. It has a changelog.
 
 This is a fan project. It is not connected with, or endorsed by, Nintendo or Capcom.
 
